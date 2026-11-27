@@ -1,0 +1,5 @@
+numpy
+trimesh
+libigl
+scipy
+plotly
