@@ -58,10 +58,7 @@ H_signed = -0.5 * np.einsum(
     "ij,ij->i", HN, N
 )
 
-
-# ---------------------------------------
-# STEP 4: Calculate Gaussian curvature
-# ---------------------------------------
+# calculate Gaussian curvatures
 
 K = igl.gaussian_curvature(V, F) * Minv
 
