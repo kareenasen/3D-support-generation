@@ -328,6 +328,9 @@ coloured according to signed mean curvature.
 
 The file can be opened directly in a web browser.
 
+<img width="748" height="746" alt="Screenshot 2026-12-08 at 3 03 56 PM" src="https://github.com/user-attachments/assets/5830e737-7e76-48b4-af0f-966298ce148b" />
+<img width="748" height="747" alt="Screenshot 2026-12-08 at 3 04 16 PM" src="https://github.com/user-attachments/assets/67ee05c0-3995-4c90-ab2d-b9b5ec79ba7e" />
+
 ### Numerical Data
 
 ```text
